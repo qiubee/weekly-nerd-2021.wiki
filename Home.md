@@ -11,4 +11,4 @@ This wiki contains articles written of the guest lectures and articles written a
 
 1. [**De verborgen wereld van Dark Patterns**](De-verborgen-wereld-van-Dark-Patterns)
 2. [**Create a secure & structered web application**](Create-a-secure-&-structered-web-application)
-3.
+3. [**De kracht van CSS Selectors**](De-kracht-van-CSS-Selectors)
