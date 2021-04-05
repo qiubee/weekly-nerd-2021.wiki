@@ -52,9 +52,9 @@ Een voorbeeld waar het **niet** werkt als je `article > h2` doet, is het volgend
 
 ```html
 <article>
-	<header>
-		<h2></h2>
-	</header>
+    <header>
+        <h2></h2>
+    </header>
 </article>
 ```
 
@@ -64,7 +64,7 @@ Het zal **wel** werken als de HTML er alsvolgt uit ziet:
 
 ```html
 <article>
-		<h2></h2>
+    <h2></h2>
 </article>
 ```
 
@@ -78,16 +78,16 @@ De *General sibling selector* is een selector die *na* het element kijkt maar *b
 
 ```html
 <article>
-	<header>
-		<h2></h2>
-	</header>
-	<section>
-		<h3></h3>
-	</section>
-	<section>
-		<h3></h3>
-	</section>
-	<footer></footer>
+    <header>
+        <h2></h2>
+    </header>
+    <section>
+        <h3></h3>
+    </section>
+    <section>
+        <h3></h3>
+    </section>
+    <footer></footer>
 </article>
 ```
 
@@ -103,14 +103,14 @@ De *Adjacent Sibling Combinator selector* selecteert het element dat direct na h
 
 ```html
 <section>
-  <h2>Een nieuw onderwerp</h2>
-  <p>Ik wordt geselecteerd!</p>
+    <h2>Een nieuw onderwerp</h2>
+    <p>Ik wordt geselecteerd!</p>
 </section>
 
 <section>
-  <h2>Een nieuw onderwerp</h2>
-  <a href="link">Een link ergens naartoe</a>
-  <p>Ik wordt niet geselecteerd!</p>
+    <h2>Een nieuw onderwerp</h2>
+    <a href="link">Een link ergens naartoe</a>
+    <p>Ik wordt niet geselecteerd!</p>
 </section>
 ```
 
