@@ -1,11 +1,4 @@
-This wiki contains articles written of the guest lectures and articles written about subjects related to frontend, backend and design.
-
-## Weekly Nerds
-
-1.
-2.
-3.
-4.
+This wiki contains articles written about subjects related to frontend, backend and design.
 
 ## Written articles
 
